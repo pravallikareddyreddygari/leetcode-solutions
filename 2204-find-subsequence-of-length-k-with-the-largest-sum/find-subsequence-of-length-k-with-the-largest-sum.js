@@ -1,4 +1,3 @@
-
 var maxSubsequence = function(nums, k) {
     let minPq = new MaxPriorityQueue({compare: (a,b) => a[0] - b[0] })
 

@@ -3,7 +3,7 @@ var returnToBoundaryCount = function (nums) {
     let boundaryCross = 0
     for (let i = 0; i < nums.length; i++) {
         currentPos += nums[i]
-        if (currentPos=== 0)
+        if (currentPos=== 0){
             boundaryCross++
         }
     }

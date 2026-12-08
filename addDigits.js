@@ -17,6 +17,5 @@ var addDigits = function (num) {
         let { sumOfDigits } = getSumAndProductOfDigits(num)
         num = sumOfDigits
     }
-
     return num // 1 digit
 };

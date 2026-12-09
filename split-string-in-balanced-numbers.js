@@ -6,7 +6,7 @@ var balancedStringSplit = function (s) {
         if (ch === 'L') left++
         if (ch === 'R') right++
         if (left === right) {
-            balancedCount++
+         balancedCount++
         }
     }
     return balancedCount

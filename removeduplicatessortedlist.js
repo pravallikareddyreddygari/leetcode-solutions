@@ -6,7 +6,6 @@ var deleteDuplicates = function (head) {
         } else {
             current = current.next
         }
-    }
-    
+    } 
     return head
 };

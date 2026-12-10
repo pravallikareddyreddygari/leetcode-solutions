@@ -5,7 +5,7 @@ var minimumAverage = function (nums) {
     for (let i = 0; i < p.length; i++) {
         while (p.length > 0) {
             let minimumValue = p.shift()
-            //cl(minimumValue)
+             //cl(minimumValue)
             let maximumValue = p.pop()
              //cl(maximumValue)
             let average = (minimumValue + maximumValue) / 2

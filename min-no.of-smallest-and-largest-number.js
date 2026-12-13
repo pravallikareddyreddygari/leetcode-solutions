@@ -9,7 +9,7 @@ var minimumAverage = function (nums) {
             let maximumValue = p.pop()
              //cl(maximumValue)
             let average = (minimumValue + maximumValue) / 2
-             avg.push(average)
+              avg.push(average)
         }
     } 
     return Math.min(...avg)

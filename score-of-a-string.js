@@ -1,6 +1,7 @@
 var scoreOfString = function (s) {
     let Asciivalues = []
     let res = []
+    
     for (let i = 0; i < s.length; i++) {
         let values = s.charCodeAt(i)
         Asciivalues.push(values)

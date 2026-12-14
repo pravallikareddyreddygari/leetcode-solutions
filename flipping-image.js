@@ -4,7 +4,7 @@ var flipAndInvertImage = function (image) {
     for (let row of image) {
         row.reverse()
         for (let j = 0; j < n; j++) { 
-             row[j] = 1 - row[j];
+            row[j] = 1 - row[j];
         }
     }
     return image;

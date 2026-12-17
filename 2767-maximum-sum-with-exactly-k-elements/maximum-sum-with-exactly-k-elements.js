@@ -1,4 +1,3 @@
-
 var maximizeSum = function (nums, k) {
     let maxNum = 0
     for (let i = 0; i < nums.length; i++) {

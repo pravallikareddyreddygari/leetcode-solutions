@@ -3,7 +3,7 @@ var balancedStringSplit = function (s) {
     let left = 0
     let right = 0 
     for (let ch of s) {
-        if (ch === 'L') left++
+        if (ch ==='L') left++
         if (ch === 'R') right++
         if (left === right) {
          balancedCount++

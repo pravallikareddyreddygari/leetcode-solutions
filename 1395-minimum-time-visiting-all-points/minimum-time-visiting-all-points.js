@@ -1,6 +1,5 @@
 var minTimeToVisitAllPoints = function (points) {
     let totalMaxDist = 0;
-
     for (let i = 1; i < points.length; i++) {
         let [x1, y1] = points[i - 1];
         let [x2, y2] = points[i];
